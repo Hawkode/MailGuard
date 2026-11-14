@@ -169,3 +169,7 @@ MailGuard/
 ## Disclaimer
 
 MailGuard highlights indicators to support manual investigation. It does not prove that an email is safe or malicious.
+
+## Licence
+
+[MIT](LICENSE). Provided as is, without warranty.
